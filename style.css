@@ -1,0 +1,30 @@
+img {
+    height: 256px;
+}
+
+body {
+    text-align: center;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/042/056/318/non_2x/8bit-pixel-art-night-sky-game-space-landscape-vector.jpg");
+    font-family: "Onest", sans-serif;
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: 800;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: rgb(69, 23, 255);
+}
+
+a,
+p {
+    text-decoration: none;
+    color: white;
+    font-size: large;
+}
